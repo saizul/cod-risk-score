@@ -1,0 +1,18 @@
+order_id,phone,customer_name,amount,status,date
+P-1001,01712345670,Rahim Uddin,1200,delivered,2026-08-02
+P-1002,01712345670,Rahim Uddin,950,delivered,2026-08-21
+P-1003,01712345670,Rahim Uddin,1600,delivered,2026-09-15
+P-1004,01712345670,Rahim Uddin,1100,delivered,2026-10-30
+P-1005,+8801819004455,Nasrin Akter,2400,delivered,2026-07-11
+P-1006,01819004455,Nasrin Akter,1800,returned,2026-09-03
+P-1007,01819-004455,Nasrin Akter,2100,delivered,2026-10-12
+P-1008,01556778899,Kamal Hossain,3200,returned,2026-06-18
+P-1009,01556778899,Kamal Hossain,2900,returned,2026-08-09
+P-1010,01556778899,Kamal Hossain,4100,returned,2026-09-27
+P-1011,01556778899,Kamal Hossain,1500,delivered,2026-10-05
+P-1012,01556778899,Kamal Hossain,2600,cancelled,2026-11-01
+P-1013,01911000222,Shirin Sultana,700,delivered,2026-10-01
+P-1014,01911000222,Shirin Sultana,650,delivered,2026-11-04
+P-1015,01633221100,Arif Khan,1250,RTO,2026-11-10
+P-1016,01633221100,Arif Khan,980,Return to origin,2026-11-20
+P-1017,01399887766,Tania Rahman,450,delivered,2026-11-02

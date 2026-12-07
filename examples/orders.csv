@@ -1,0 +1,11 @@
+order_id,customer_name,phone,shipping_address,cod_amount,created_at
+W-2001,Rahim Uddin,01712345670,"House 12, Road 5, Dhanmondi, Dhaka",1450,2026-12-07 10:05
+W-2002,Kamal Hossain,01556778899,"Flat 3B, Mirpur 10, Dhaka",3800,2026-12-07 10:20
+W-2003,Test,01811111111,test,5000,2026-12-07 10:31
+W-2004,Mitu,0171234,Mirpur,1200,2026-12-07 11:02
+W-2005,Sajib Ahmed,01999123456,"Village Kalikapur, Sadar, Jhenaidah",900,2026-12-07 11:15
+W-2006,Sajib Ahmed,01999123456,"Village Kalikapur, Sadar, Jhenaidah",900,2026-12-07 11:19
+W-2007,Nasrin Akter,01819004455,"বাসা ১৪, রোড ২, উত্তরা সেক্টর ৭, ঢাকা",9500,2026-12-07 12:40
+W-2008,Hasan Ali,01633221100,"Agrabad C/A, Chattogram",1750,2026-12-07 13:05
+W-2009,Rana,01477665544,"near the big mosque",8500,2026-12-07 13:30
+W-2010,Shirin Sultana,+880 1911-000222,"Holding 22, Ward 4, Sreemangal, Moulvibazar",780,2026-12-07 14:00
