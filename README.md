@@ -165,7 +165,7 @@ from cod_risk_score import Order, Scorer, Weights, read_history
 
 scorer = Scorer(read_history("past_orders.csv"), weights=Weights(high_value=Decimal(8000)))
 r = scorer.score(Order("W-2002", "01556778899", "Flat 3B, Mirpur 10, Dhaka", Decimal(3800)))
-print(r.score, r.level, r.action)           # 61 high ask for advance payment ...
+print(r.score, r.level, r.action)  # 61 high ask for advance payment ...
 for reason in r.reasons:
     print(reason.code, reason.points, reason.text)
 ```
